@@ -45,5 +45,6 @@ Tech articles on [Qiita](https://qiita.com/yahayuta) (in Japanese). Recent ones 
 - [Apps Script that keeps running after its author leaves: an order-intake tool handed over with a settings sheet, a run log, review and tests](https://qiita.com/yahayuta/items/1dedbe4dbee36e000c96)
 - [From hearing a team's pain point to a working tool in an hour: how I split the work with AI to build tools people actually use](https://qiita.com/yahayuta/items/b6a0aa396c8584b6b3c8)
 - [Not building an admin screen where stock never adds up: safe allocation, cancellation and concurrent updates in Laravel](https://qiita.com/yahayuta/items/b59278ecc3737a2ca233)
+- [Finding the numbers that won't match before the switch: three tools for moving an Oracle-era Java web app to Spring Boot + PostgreSQL](https://qiita.com/yahayuta/items/cc5a23c71b5902b8433d)
 
 Earlier articles cover OpenAI / ChatGPT, Vertex AI and AI bots.
